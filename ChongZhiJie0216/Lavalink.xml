@@ -20,7 +20,7 @@
   <Category>MediaServer:Music</Category>
   <WebUI/>
   <TemplateURL/>https://raw.githubusercontent.com/ChongZhiJie0216/unraid-docker-templates/main/ChongZhiJie0216/Lavalink.xml
-  <Icon>https://serux.pro/9e83af1581.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ChongZhiJie0216/unraid-docker-templates/main/images/lavalink-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
